@@ -7,3 +7,8 @@ body {
     rgba(237, 221, 83, 1) 100%
   );
 }
+
+.FotoBolsonaro {
+    height: 200%;
+    width: 250px;
+}
